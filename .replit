@@ -1,0 +1,10 @@
+modules = ["nodejs-24"]
+run = "node index.js"
+
+[deployment]
+run = ["node", "index.js"]
+deploymentTarget = "autoscale"
+
+[[ports]]
+localPort = 3000
+externalPort = 80
